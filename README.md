@@ -1,2 +1,2 @@
-# WebDevelopmeny
+# WebDevelopment
 WebDevelopment Project
